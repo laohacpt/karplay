@@ -124,3 +124,24 @@ Author: Mr Hạc (tùy biến giao diện)
 Icon: file:///var/jb/Library/PreferenceLoader/Preferences/KarPlayPloPackageIcon.png
 Name: KarPlay Plo
 
+Package: com.mrhac.karplayplo
+Name: KarPlay Plo
+Version: 1.2.4
+Architecture: iphoneos-arm64
+Description: KarPlay Plo 1.2.4 - Trip Report + Preview, Gapless UI & Thermal Optimization. Ghi nhận thời gian kết nối và quãng đường GPS ước tính, thông báo sau khi ngắt kết nối, lịch sử 50 chuyến. Tùy biến: Mr Hạc; mô-đun HUD: WynHUD.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến giao diện)
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Provides: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay (= 0.4.0)
+Tag: compatible_min::ios15.0, compatible_max::ios18.9
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/KarPlayPloPackageIcon.png
+Installed-Size: 2317
+Filename: KarPlay_Plo_1.2.4_Trip_Report_Preview_iOS15.7_Rootless.deb
+Size: 446848
+MD5sum: abde5bdb660e8add99e524f059d324b5
+SHA1: 34b1efce1002fa37e43648ebe2760a3eec0a325d
+SHA256: 00b0086dc4a69dc6ef6785f49d881f6a63e576ff51f24a96f39e5bcc7d1288f1
+
