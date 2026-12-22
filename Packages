@@ -1,0 +1,84 @@
+Package: com.mrhac.karplayplo
+Version: 1.0-3
+Architecture: iphoneos-arm64
+Maintainer: Mr Hạc
+Installed-Size: 2182
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Provides: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay (= 0.4.0)
+Filename: KarPlay_Plo_1.0_WynHUD_0.4.0_iOS15.7_Rootless_UnifiedMenu.deb
+Size: 416948
+MD5sum: 9ae263901e1992a6e799c1b457fa0166
+SHA1: 2059356f151cbc0b0146924158539bff7b00facb
+SHA256: a385aa0875e9a0bcb1c78852fe89a76ea4e6520e143fa172ad8b0015b170b7aa
+Section: Tweaks
+Description: KarPlay Plo 1.0 + WynHUD 0.4.0 - chia màn hình CarPlay, cấu hình iPhone, HUD tốc độ và giới hạn tốc độ/cảnh báo từ Wyn trên Google Maps. Tùy biến giao diện: Mr Hạc; mô-đun HUD: WynHUD.
+Tag: compatible_min::ios15.0, compatible_max::ios18.9
+Author: Mr Hạc (tùy biến giao diện)
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/KarPlayPloPackageIcon.png
+Name: KarPlay Plo
+
+Package: com.mrhac.karplayplo
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: Mr Hạc
+Installed-Size: 2384
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Provides: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay (= 0.4.0)
+Filename: KarPlay_Plo_1.1_Thermal_Optimization_iOS15.7_Rootless.deb
+Size: 417992
+MD5sum: 981b374fc234c5a993149d8033ffa7a4
+SHA1: 0a29e852b976f6d4b86c7c69344e1b870609921e
+SHA256: 6032b6145943e8e5193463c9ad7eae4651f68e7ee8b0ed441666f3da88863dcf
+Section: Tweaks
+Description: KarPlay Plo 1.1 - Thermal Optimization + WynHUD 0.4.0. Chia màn hình CarPlay, cấu hình iPhone, HUD Wyn trên Google Maps; giảm tác vụ phụ theo trạng thái nhiệt iOS. Tùy biến: Mr Hạc; mô-đun HUD: WynHUD.
+Tag: compatible_min::ios15.0, compatible_max::ios18.9
+Author: Mr Hạc (tùy biến giao diện)
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/KarPlayPloPackageIcon.png
+Name: KarPlay Plo
+
+Package: com.mrhac.karplayplo
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: Mr Hạc
+Installed-Size: 2356
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Provides: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay (= 0.4.0)
+Filename: KarPlay_Plo_1.2_Adaptive_UI_Thermal_Optimization_iOS15.7_Rootless.deb
+Size: 420688
+MD5sum: 0b7b80addae30754797edf5db6f70abe
+SHA1: eb6a335065d43168676278bf7f95242d321673d9
+SHA256: 938f92b91f17160d75c1f35c661c7e849396d05bcf3a9c81396083f19511131a
+Section: Tweaks
+Description: KarPlay Plo 1.2 - Adaptive UI & Thermal Optimization + WynHUD 0.4.0. Giao diện CarPlay tối ưu, tỉ lệ chia nhanh, cấu hình iPhone tự giãn và preset iPhone 8. Giữ tối ưu nhiệt 1.1. Tùy biến: Mr Hạc; mô-đun HUD: WynHUD.
+Tag: compatible_min::ios15.0, compatible_max::ios18.9
+Author: Mr Hạc (tùy biến giao diện)
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/KarPlayPloPackageIcon.png
+Name: KarPlay Plo
+
+Package: com.mrhac.karplayplo
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: Mr Hạc
+Installed-Size: 2360
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Provides: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay (= 0.4.0)
+Filename: KarPlay_Plo_1.2.1_Gapless_UI_Thermal_iOS15.7_Rootless.deb
+Size: 420792
+MD5sum: f8c20e79ebcc19e0b4f5329a26e502ef
+SHA1: eabc495c5db924aa6607c2b1feed0c5fe7473b7c
+SHA256: 328998beb69e5e7c01326bebc47b22a22fe91851a72625e5cf12e043bb4f59d9
+Section: Tweaks
+Description: KarPlay Plo 1.2.1 - Gapless Split UI & Thermal Optimization + WynHUD 0.4.0. Hai ô sát nhau, khoảng cách 0pt, giữ tỉ lệ chia và kéo điều chỉnh; giữ tối ưu nhiệt 1.1 và giao diện 1.2. Tùy biến: Mr Hạc; mô-đun HUD: WynHUD.
+Tag: compatible_min::ios15.0, compatible_max::ios18.9
+Author: Mr Hạc (tùy biến giao diện)
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/KarPlayPloPackageIcon.png
+Name: KarPlay Plo
+
