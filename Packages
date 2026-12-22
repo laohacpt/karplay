@@ -103,3 +103,24 @@ Author: Mr Hạc (tùy biến giao diện)
 Icon: file:///var/jb/Library/PreferenceLoader/Preferences/KarPlayPloPackageIcon.png
 Name: KarPlay Plo
 
+Package: com.mrhac.karplayplo
+Version: 1.2.3
+Architecture: iphoneos-arm64
+Maintainer: Mr Hạc
+Installed-Size: 2404
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Provides: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay (= 0.4.0)
+Filename: KarPlay_Plo_1.2.3_Standardized_Branding_Preview_iOS15.7_Rootless.deb
+Size: 433068
+MD5sum: d03ab947726520196d9a07407c1ecf4e
+SHA1: 7354784822a9ed866dc13945921dd5c8d514cb0c
+SHA256: c87717f2c1d5be677a5295447320389bc6270f1fd4e188bc2b6c46e14fe112bc
+Section: Tweaks
+Description: KarPlay Plo 1.2.3 - Branding Standardization + Preview, Gapless UI & Thermal Optimization. Chuẩn hóa tên bộ nạp và menu KarPlay Plo, giữ cấu hình, xem trước, khoảng chia 0pt và WynHUD 0.4.0. Tùy biến: Mr Hạc; mô-đun HUD: WynHUD.
+Tag: compatible_min::ios15.0, compatible_max::ios18.9
+Author: Mr Hạc (tùy biến giao diện)
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/KarPlayPloPackageIcon.png
+Name: KarPlay Plo
+

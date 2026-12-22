@@ -1,6 +1,6 @@
 # KarPlay Plo — Kho Sileo công khai
 
-Năm phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
+Sáu phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
 
 | Phiên bản | Debian |
 | --- | --- |
@@ -9,6 +9,7 @@ Năm phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `i
 | Adaptive UI & Thermal Optimization 1.2 | 1.2 |
 | Gapless UI & Thermal Optimization 1.2.1 | 1.2.1 |
 | Preview & Gapless UI 1.2.2 | 1.2.2 |
+| Branding Standardization 1.2.3 | 1.2.3 |
 
 ## Xuất bản trên GitHub Pages
 
@@ -16,8 +17,10 @@ Năm phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `i
 Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển thị vào Sources trong Sileo.
 
-Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và năm DEB nguyên vẹn. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
+Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và sáu DEB nguyên vẹn. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
 Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
 
 Bản 1.2.2: mở biểu tượng KarPlay Plo trên iPhone > Xem trước & chọn ứng dụng. Bản xem trước mô phỏng tên, icon và vị trí; không phải video trực tiếp của app. Bấm Áp dụng mới lưu cấu hình.
+
+Bản 1.2.3: đổi tên bộ nạp và bundle cài đặt thành KarPlayPlo; giữ định danh nội bộ, cấu hình, chức năng và ghi công gốc.
