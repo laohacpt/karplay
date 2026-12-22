@@ -82,3 +82,24 @@ Author: Mr Hạc (tùy biến giao diện)
 Icon: file:///var/jb/Library/PreferenceLoader/Preferences/KarPlayPloPackageIcon.png
 Name: KarPlay Plo
 
+Package: com.mrhac.karplayplo
+Version: 1.2.2
+Architecture: iphoneos-arm64
+Maintainer: Mr Hạc
+Installed-Size: 2400
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Provides: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay (= 0.4.0)
+Filename: KarPlay_Plo_1.2.2_Preview_Gapless_UI_Thermal_iOS15.7_Rootless.deb
+Size: 432524
+MD5sum: 757a70ee84e9491c90e0b473b882a85e
+SHA1: 315a016df4f9410f5f3a24e599ea26212d06f09d
+SHA256: 4062b49bb4c3372d137905b241ff21ea144d7cf3163cedacd8a76dce2f3f8c26
+Section: Tweaks
+Description: KarPlay Plo 1.2.2 - Preview & Gapless UI + Thermal Optimization + WynHUD 0.4.0. Xem trước bố cục, chọn ứng dụng cho từng ô trên iPhone, áp dụng bản nháp; giữ khoảng chia 0pt và tối ưu nhiệt bản trước. Tùy biến: Mr Hạc; mô-đun HUD: WynHUD.
+Tag: compatible_min::ios15.0, compatible_max::ios18.9
+Author: Mr Hạc (tùy biến giao diện)
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/KarPlayPloPackageIcon.png
+Name: KarPlay Plo
+
