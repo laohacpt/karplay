@@ -17,4 +17,4 @@ Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển th
 
 Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và bốn DEB nguyên vẹn. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
-Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
+Ghi công: tùy biến giao diện Mr Hạc; WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
