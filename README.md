@@ -1,6 +1,6 @@
 # KarPlay Plo — Kho Sileo công khai
 
-Bảy phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
+Tám phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
 
 | Phiên bản | Debian |
 | --- | --- |
@@ -11,6 +11,7 @@ Bảy phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `
 | Preview & Gapless UI 1.2.2 | 1.2.2 |
 | Branding Standardization 1.2.3 | 1.2.3 |
 | Trip Report 1.2.4 | 1.2.4 |
+| Smart Thermal & Code Optimization 1.2.5 | 1.2.5 |
 
 ## Xuất bản trên GitHub Pages
 
@@ -18,12 +19,14 @@ Bảy phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `
 Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển thị vào Sources trong Sileo.
 
-Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và bảy DEB nguyên vẹn. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
+Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và tám DEB nguyên vẹn. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
-Ghi công: tùy biến giao diện Mr Hạc Developer; WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
+Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
 
 Bản 1.2.2: mở biểu tượng KarPlay Plo trên iPhone > Xem trước & chọn ứng dụng. Bản xem trước mô phỏng tên, icon và vị trí; không phải video trực tiếp của app. Bấm Áp dụng mới lưu cấu hình.
 
 Bản 1.2.3: đổi tên bộ nạp và bundle cài đặt thành KarPlayPlo; giữ định danh nội bộ, cấu hình, chức năng và ghi công gốc.
 
 Bản 1.2.4: ghi nhận thời gian kết nối, quãng đường GPS ước tính, banner sau ngắt kết nối trên iPhone đã mở khóa và lịch sử tối đa 50 chuyến. Chưa thử trên xe thật; dữ liệu GPS không đủ sẽ được đánh dấu.
+
+Bản 1.2.5: giới hạn trạng thái UNKNOWN, ngắt GPS khi mất xác nhận, tránh cộng đoạn khi bật lại GPS và nhiễu đứng yên, cache cấu hình và icon. Đã kiểm thử logic/build, chưa đo nhiệt hoặc thử CarPlay thật.
