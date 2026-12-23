@@ -1,6 +1,6 @@
 # CarPlayPro — Kho Sileo
 
-Hai mươi mốt phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
+Hai mươi hai phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
 
 | Phiên bản | Debian |
 | --- | --- |
@@ -25,6 +25,7 @@ Hai mươi mốt phiên bản dùng chung package ID `com.mrhac.karplayplo`, ki�
 | CarPlayPro — Clean Bubble UI | 1.3.6 |
 | CarPlayPro — Source Checkbox | 1.3.7 |
 | CarPlayPro — Smart Defaults | 1.3.8 |
+| CarPlayPro — AI Maps Trip GPS | 1.3.9 |
 
 ## Xuất bản trên GitHub Pages
 
@@ -32,7 +33,7 @@ Hai mươi mốt phiên bản dùng chung package ID `com.mrhac.karplayplo`, ki�
 Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển thị vào Sources trong Sileo.
 
-Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và hai mươi mốt DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
+Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và hai mươi hai DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
 Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
 
@@ -74,3 +75,6 @@ Bỏ mục Chẩn đoán và footer phiên bản, bỏ nút Maps thử nghiệm 
 
 ## Bản 1.3.8 — Smart Defaults
 Công tắc nguồn kiểu chung, tỷ lệ 70/30, mặc định hiện tên bài hát, ghim vị trí đỗ xe và GPS iPhone. Chữ chân trang Editor by Hạc với hiệu ứng đỏ-xanh. Không thêm nguồn XMAP giả; chưa có API giới hạn tốc độ được xác minh. Bản ARM64 rootless chưa kiểm thử trên iPhone/xe. Giữ ghi công và quyền phân phối.
+
+## Bản 1.3.9 – AI Maps Trip GPS
+Nguồn GPS tùy chọn AI Maps (thử nghiệm) và tốc độ GPS trung bình/tối đa, giữ GPS dự phòng. Không đọc lịch sử riêng hoặc giới hạn tốc độ AI Maps. Chưa chạy trên iPhone.

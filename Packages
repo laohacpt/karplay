@@ -434,3 +434,23 @@ MD5sum: 3858dee7ff371e6e5f34a4bfb4bf69dc
 SHA1: b20e2258ca96e631c51303363bdb9ce6861182d2
 SHA256: aa504ecc31b4e78dcf50a59133deec87c841a78e0ca4a989e9fb703251d1194e
 
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.3.9
+Architecture: iphoneos-arm64
+Description: CarPlayPro 1.3.9 - AI Maps GPS tùy chọn (thử nghiệm), tốc độ GPS trung bình/tối đa, giữ Auto Fill và nhật ký. Lề 0.2.7: bechou.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến); bechou (Lề)
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
+Tag: compatible_min::ios15.0, compatible_max::ios15.7
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 7414
+Filename: CarPlayPro_1.3.9_AIMaps_Trip_GPS_iOS15.7_Rootless.deb
+Size: 1264384
+MD5sum: 212f7fb21a2c1745eed06effa849ee0c
+SHA1: c5c16a7b53e2c790145e9064eac8bb4870b90bd6
+SHA256: 5e3bef19626fa7fe3f45d04a1998676e8e0c89a31867e3cea5b7822fbdacaf7a
+
