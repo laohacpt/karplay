@@ -1,6 +1,6 @@
 # CarPlayPro — Kho Sileo
 
-Mười bảy phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
+Mười tám phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
 
 | Phiên bản | Debian |
 | --- | --- |
@@ -21,6 +21,7 @@ Mười bảy phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến
 | CarPlayPro — Menu Cleanup TEST | 1.3.2 |
 | CarPlayPro — Lề HUD TEST | 1.3.3 |
 | CarPlayPro — Unified Branding | 1.3.4 |
+| CarPlayPro — Auto Fill | 1.3.5 |
 
 ## Xuất bản trên GitHub Pages
 
@@ -28,7 +29,7 @@ Mười bảy phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến
 Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển thị vào Sources trong Sileo.
 
-Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và mười bảy DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
+Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và mười tám DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
 Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
 
@@ -58,3 +59,6 @@ Bản 1.3.1: GOFA, Google Maps thử nghiệm (tốc độ CoreLocation, không 
 
 ## Bản 1.3.4
 Tên kho, tên gói hiển thị: CarPlayPro. Giữ package ID cũ để cập nhật; miền cấu hình mới com.carplaypro.app.prefs, chỉ sao chép nếu tệp mới chưa có. Ghi công Lề 0.2.7: bechou. Bản 1.3.2–1.3.4 chưa thử trực tiếp trên thiết bị, nên sao lưu trước khi cài; Google Maps chỉ đang thử nghiệm đọc tốc độ trong chẩn đoán. Kho ZIP được bàn giao riêng, cần xác nhận quyền phân phối Lề trước khi đưa lên GitHub công khai. Không lập thêm stanza 1.3.1 Lề TEST vì trùng số phiên bản. Các bản cũ không bị đổi.
+
+## Bản 1.3.5 — Auto Fill
+Bỏ lề ngoài vùng làm việc, đồng bộ lại scene theo ô thực tế khi đổi 1–2 ô, giữ lại Dock, tiêu đề từng ô, tỷ lệ chia, tùy chọn tỷ lệ chữ và Lề 0.2.7. Bản thử nghiệm ARM64 rootless iOS 15.7; chưa kiểm thử trực tiếp trên xe. Kho ZIP riêng: chỉ xuất bản các thành phần có quyền phân phối; giữ ghi công.

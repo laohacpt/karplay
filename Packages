@@ -338,9 +338,9 @@ Package: com.mrhac.karplayplo
 Name: CarPlayPro
 Version: 1.3.4
 Architecture: iphoneos-arm64
-Description: CarPlayPro 1.3.4 - Cấu hình bong bóng, bố cục CarPlay, nhật ký và Google Maps thử nghiệm..
+Description: CarPlayPro 1.3.4 - Cấu hình bong bóng, bố cục CarPlay, nhật ký và Google Maps thử nghiệm. Lề 0.2.7: bechou.
 Maintainer: Mr Hạc
-Author: Mr Hạc 
+Author: Mr Hạc (tùy biến); bechou (Lề)
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
 Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
@@ -353,4 +353,24 @@ Size: 1255968
 MD5sum: 42714a6d4fc5943adc9fc3dddb2090a8
 SHA1: 2ffa1fb82d9bf08b0b5d95118b3f4cf4b655a230
 SHA256: f7a380a4641b022c8f0f5cc0522467f71b086b1680e2a7ba3b26758168af08b2
+
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.3.5
+Architecture: iphoneos-arm64
+Description: CarPlayPro 1.3.5 - Tự lấp đầy vùng cửa sổ CarPlay, giữ Dock, cấu hình bong bóng và nhật ký. Lề 0.2.7: bechou.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến); bechou (Lề)
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
+Tag: compatible_min::ios15.0, compatible_max::ios15.7
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 7398
+Filename: CarPlayPro_1.3.5_Auto_Fill_iOS15.7_Rootless.deb
+Size: 1258332
+MD5sum: 2f4ea083d8725d9d9d24c851e3bf482d
+SHA1: 52ba95f1937fedb605206b81209c31896161b9ae
+SHA256: 1455bbf1274a132e7d06096efa6c55aced338bdd016eb00c12d9330ee4666960
 
