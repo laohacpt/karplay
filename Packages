@@ -229,3 +229,24 @@ MD5sum: 4baa2fbc005ef6b25895e9975886e600
 SHA1: f35e7760fbb0e590858df8114bef1a40f69077ae
 SHA256: 95a6a007b758b47e4311a84f7401b54c9449321daa1cd2acc114e0bc0f674f81
 
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.2.9
+Architecture: iphoneos-arm64
+Description: CarPlayPro 1.2.9 - Native Speed HUD. Bong bóng tốc độ GPS độc lập; cấu hình trực tiếp trong ứng dụng CarPlayPro, không cần SidePlay2 hoặc WynHUD. Giữ GPS chuyến đi, chia màn hình, cấu hình và lịch sử. Tùy biến: Mr Hạc.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến giao diện)
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Replaces: com.hobang.carplay, com.mrhac.xetanghac
+Provides: com.hobang.carplay, com.mrhac.xetanghac
+Tag: compatible_min::ios15.0, compatible_max::ios18.9
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 1564
+Filename: CarPlayPro_1.2.9_Native_Speed_HUD_iOS15.7_Rootless.deb
+Size: 403480
+MD5sum: f768f77f454b27b75ace3ed9286768f6
+SHA1: e2ee0687964d8fe9dae1c66fbb3e71c31f920757
+SHA256: 04caf46ffc576b4d526eebe5ef3f2edc9739b1a1271da8910b3f5b20a4244c34
+
