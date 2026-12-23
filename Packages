@@ -166,3 +166,24 @@ MD5sum: 0104f0f589348c28f0c02c8e86ab8362
 SHA1: 7c0495c18d9b53e717859e69e9a10c0cd5a8025c
 SHA256: 8fb3710daa0a2cc1aad2f754b74aea56cbc1b5c89e55207142976a26cbdd2297
 
+Package: com.mrhac.karplayplo
+Name: KarPlay Plo
+Version: 1.2.6
+Architecture: iphoneos-arm64
+Description: KarPlay Plo 1.2.6 - Compact Menu + Smart Thermal. Bỏ phần mô tả menu, giữ tên mục, giá trị, trạng thái; giữ Trip Report, Preview, Gapless UI và tối ưu nhiệt 1.2.5. Tùy biến: Mr Hạc; mô-đun HUD: WynHUD.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến giao diện)
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Provides: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay (= 0.4.0)
+Tag: compatible_min::ios15.0, compatible_max::ios18.9
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/KarPlayPloPackageIcon.png
+Installed-Size: 2317
+Filename: KarPlay_Plo_1.2.6_Compact_Menu_iOS15.7_Rootless.deb
+Size: 448384
+MD5sum: 01ee8bae59e83a809d3f5ac5237467e7
+SHA1: b49ff57d2ae352570be930e629e69d32b7aefa29
+SHA256: dd0d5fbfdb8b5c89f58c7ac75e0609d7c3de59bdb85f700887dde53e66adfddb
+
