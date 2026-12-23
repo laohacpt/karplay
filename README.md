@@ -1,6 +1,6 @@
 # CarPlayPro — Kho Sileo
 
-Hai mươi hai phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
+Hai mươi ba phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
 
 | Phiên bản | Debian |
 | --- | --- |
@@ -26,6 +26,7 @@ Hai mươi hai phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiế
 | CarPlayPro — Source Checkbox | 1.3.7 |
 | CarPlayPro — Smart Defaults | 1.3.8 |
 | CarPlayPro — AI Maps Trip GPS | 1.3.9 |
+| CarPlayPro — AI Maps HUD | 1.4.0 |
 
 ## Xuất bản trên GitHub Pages
 
@@ -33,7 +34,7 @@ Hai mươi hai phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiế
 Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển thị vào Sources trong Sileo.
 
-Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và hai mươi hai DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
+Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và hai mươi ba DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
 Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
 
@@ -78,3 +79,6 @@ Công tắc nguồn kiểu chung, tỷ lệ 70/30, mặc định hiện tên bà
 
 ## Bản 1.3.9 – AI Maps Trip GPS
 Nguồn GPS tùy chọn AI Maps (thử nghiệm) và tốc độ GPS trung bình/tối đa, giữ GPS dự phòng. Không đọc lịch sử riêng hoặc giới hạn tốc độ AI Maps. Chưa chạy trên iPhone.
+
+## Bản 1.4.0 – AI Maps HUD
+Bổ sung nguồn AI Maps trên bong bóng hiện có, GPS thử nghiệm, chữ Editor by Hạc di chuyển ngang. Không có giới hạn tốc độ AI Maps khi chưa xác minh nguồn. Chưa thử thực tế trên iPhone.
