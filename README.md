@@ -1,6 +1,6 @@
 # CarPlayPro & KarPlay Plo — Kho Sileo công khai
 
-Mười hai phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
+Mười ba phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
 
 | Phiên bản | Debian |
 | --- | --- |
@@ -16,6 +16,7 @@ Mười hai phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến t
 | CarPlayPro — GPS Recovery & Branding | 1.2.7 |
 | CarPlayPro — SidePlay2 HUD Companion | 1.2.8 |
 | CarPlayPro — Native Speed HUD | 1.2.9 |
+| CarPlayPro — Smart Traffic HUD | 1.3.0 |
 
 ## Xuất bản trên GitHub Pages
 
@@ -23,7 +24,7 @@ Mười hai phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến t
 Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển thị vào Sources trong Sileo.
 
-Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và mười hai DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
+Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và mười ba DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
 Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
 
@@ -44,3 +45,5 @@ Kho URL cũ: https://laohacpt.github.io/karplay-plo/ (không đổi URL hoặc m
 Bản 1.2.8: bỏ toàn bộ WynHUD trong payload, mở SidePlay2 cài độc lập để cấu hình bong bóng tốc độ từ VietMap Live/GOFA/Waze. Không tích hợp binary SidePlay2; hai tweak chưa kiểm chứng đồng thời. Xem README_BUILD.md trong source để kiểm tra khi xe đỗ. Các DEB cũ không thay đổi.
 
 Bản 1.2.9: HUD tốc độ GPS độc lập (vị trí 4 góc, 3 kích thước, nền, ngưỡng cá nhân) chỉnh trực tiếp từ CarPlayPro, không dùng SidePlay2/WynHUD. Không lấy giới hạn đường/camera từ các app dẫn đường. Tích hợp GPS chuyến đi và nguồn GPS iPhone có cấp quyền. Chưa xác minh chạy trên iPhone/xe thật. Các DEB cũ giữ nguyên.
+
+Bản 1.3.0: GOFA 4.2.3 Native ưu tiên thử nghiệm (dictionary/getter ObjC, chưa đọc Swift thuần); GPS dự phòng, Goong API tùy chọn. VIETMAP chưa kết nối. Chưa xác minh trên iPhone/xe thật. Chỉ cài và cấu hình khi đỗ xe.
