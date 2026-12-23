@@ -271,3 +271,86 @@ MD5sum: 8b8530141a2600816ef478ce8c377046
 SHA1: 5569cd6738307a6287b6f92fee21c54a631d3c9b
 SHA256: 3f2e06ed67aa69e4a795d9bcecda0b00d46a815439381db857cd61c5d4660ad4
 
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Description: CarPlayPro 1.3.1 - Smart Traffic HUD. GOFA, Google Maps thử nghiệm (tốc độ GPS, không đọc giới hạn), GPS dự phòng; không cần API key. HUD, chia màn hình và nhật ký. VIETMAP chưa tích hợp. Tùy biến: Mr Hạc.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến giao diện)
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed
+Replaces: com.hobang.carplay, com.mrhac.xetanghac
+Provides: com.hobang.carplay, com.mrhac.xetanghac
+Tag: compatible_min::ios15.0, compatible_max::ios15.7
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 1718
+Filename: CarPlayPro_1.3.1_Smart_Traffic_HUD_iOS15.7_Rootless.deb
+Size: 417440
+MD5sum: d45383a9f04e1c8b480486623e7dafca
+SHA1: 3581a710cfea637e989c3abc2f67c9d152fdf489
+SHA256: ce411691477444a7a9743da7b25bbd90b06ad9172c57c2d4ee51ba52da9eb292
+
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.3.2
+Architecture: iphoneos-arm64
+Description: CarPlayPro 1.3.2 - experimental menu cleanup with original Le 0.2.7 by bechou. Nested Settings link; runtime untested.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến giao diện)
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
+Provides: com.hobang.carplay, com.mrhac.xetanghac
+Tag: compatible_min::ios15.0, compatible_max::ios15.7
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 7430
+Filename: CarPlayPro_1.3.2_Menu_Cleanup_TEST.deb
+Size: 1270452
+MD5sum: 410e21740dd8e8825752c63a70469c1c
+SHA1: 54cbde95ac3cd04effed46399fce1cdd51eda375
+SHA256: 468faa459d390d0ece0870b5d054f253c06c611212b52db409b1684fcc437aee
+
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.3.3
+Architecture: iphoneos-arm64
+Description: CarPlayPro 1.3.3 - Cấu hình bong bóng Lề trong ứng dụng, Google Maps thử nghiệm. Lề 0.2.7: bechou. Bản thử nghiệm cá nhân.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến); bechou (Lề)
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
+Provides: com.hobang.carplay, com.mrhac.xetanghac
+Tag: compatible_min::ios15.0, compatible_max::ios15.7
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 7395
+Filename: CarPlayPro_1.3.3_Le_HUD_GoogleMaps_TEST_iOS15.7_Rootless.deb
+Size: 1257752
+MD5sum: 2ae1c5cad5c8d3a154a5227faf61509e
+SHA1: ebaddfb776aab4a9f77d16e2851c09e9d874b006
+SHA256: f23c25f2c074444954bd6769cac17a89faf3e4b61013d4f1dba8a5fa4f5543a7
+
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.3.4
+Architecture: iphoneos-arm64
+Description: CarPlayPro 1.3.4 - Cấu hình bong bóng, bố cục CarPlay, nhật ký và Google Maps thử nghiệm..
+Maintainer: Mr Hạc
+Author: Mr Hạc 
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
+Tag: compatible_min::ios15.0, compatible_max::ios15.7
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 7396
+Filename: CarPlayPro_1.3.4_Unified_Branding_iOS15.7_Rootless.deb
+Size: 1255968
+MD5sum: 42714a6d4fc5943adc9fc3dddb2090a8
+SHA1: 2ffa1fb82d9bf08b0b5d95118b3f4cf4b655a230
+SHA256: f7a380a4641b022c8f0f5cc0522467f71b086b1680e2a7ba3b26758168af08b2
+
