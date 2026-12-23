@@ -1,6 +1,6 @@
 # CarPlayPro — Kho Sileo
 
-Hai mươi ba phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
+Hai mươi lăm phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
 
 | Phiên bản | Debian |
 | --- | --- |
@@ -27,6 +27,8 @@ Hai mươi ba phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến
 | CarPlayPro — Smart Defaults | 1.3.8 |
 | CarPlayPro — AI Maps Trip GPS | 1.3.9 |
 | CarPlayPro — AI Maps HUD | 1.4.0 |
+| CarPlayPro — Independent AI Maps HUD | 1.4.1 |
+| CarPlayPro — Sileo Metadata | 1.4.1-1 |
 
 ## Xuất bản trên GitHub Pages
 
@@ -34,7 +36,7 @@ Hai mươi ba phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến
 Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển thị vào Sources trong Sileo.
 
-Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và hai mươi ba DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
+Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và hai mươi lăm DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
 Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
 
@@ -82,3 +84,9 @@ Nguồn GPS tùy chọn AI Maps (thử nghiệm) và tốc độ GPS trung bình
 
 ## Bản 1.4.0 – AI Maps HUD
 Bổ sung nguồn AI Maps trên bong bóng hiện có, GPS thử nghiệm, chữ Editor by Hạc di chuyển ngang. Không có giới hạn tốc độ AI Maps khi chưa xác minh nguồn. Chưa thử thực tế trên iPhone.
+
+## Bản 1.4.1 – Independent AI Maps HUD
+HUD độc lập dùng tốc độ GPS iPhone; không cần mở AI Maps. API AI Maps chưa được cấp nên không hiển thị giới hạn tốc độ, biển báo hay camera từ AI Maps. Chưa thử trực tiếp trên iPhone/xe.
+
+## Bản 1.4.1-1 – Sileo Metadata
+Mô tả, tác giả và người duy trì trong Sileo: Mr Hạc. Chỉ chỉnh metadata; chức năng và payload của 1.4.1 không đổi. Các ghi công đi kèm và gói lịch sử giữ nguyên.

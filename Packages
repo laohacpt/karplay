@@ -317,9 +317,9 @@ Package: com.mrhac.karplayplo
 Name: CarPlayPro
 Version: 1.3.3
 Architecture: iphoneos-arm64
-Description: CarPlayPro 1.3.3 - Cấu hình bong bóng Lề trong ứng dụng, Google Maps thử nghiệm. Bản thử nghiệm cá nhân.
+Description: CarPlayPro 1.3.3 - Cấu hình bong bóng Lề trong ứng dụng, Google Maps thử nghiệm. Lề 0.2.7: bechou. Bản thử nghiệm cá nhân.
 Maintainer: Mr Hạc
-Author: Mr Hạc
+Author: Mr Hạc (tùy biến); bechou (Lề)
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
 Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
@@ -338,9 +338,9 @@ Package: com.mrhac.karplayplo
 Name: CarPlayPro
 Version: 1.3.4
 Architecture: iphoneos-arm64
-Description: CarPlayPro 1.3.4 - Cấu hình bong bóng, bố cục CarPlay, nhật ký và Google Maps thử nghiệm.
+Description: CarPlayPro 1.3.4 - Cấu hình bong bóng, bố cục CarPlay, nhật ký và Google Maps thử nghiệm. Lề 0.2.7: bechou.
 Maintainer: Mr Hạc
-Author: Mr Hạc
+Author: Mr Hạc (tùy biến); bechou (Lề)
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
 Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
@@ -358,9 +358,9 @@ Package: com.mrhac.karplayplo
 Name: CarPlayPro
 Version: 1.3.5
 Architecture: iphoneos-arm64
-Description: CarPlayPro 1.3.5 - Tự lấp đầy vùng cửa sổ CarPlay, giữ Dock, cấu hình bong bóng và nhật ký.
+Description: CarPlayPro 1.3.5 - Tự lấp đầy vùng cửa sổ CarPlay, giữ Dock, cấu hình bong bóng và nhật ký. Lề 0.2.7: bechou.
 Maintainer: Mr Hạc
-Author: Mr Hạc
+Author: Mr Hạc (tùy biến); bechou (Lề)
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
 Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
@@ -398,8 +398,9 @@ Package: com.mrhac.karplayplo
 Name: CarPlayPro
 Version: 1.3.7
 Architecture: iphoneos-arm64
-Description: CarPlayPro 1.3.7 - Checkbox nguồn tốc độ, Waze iOS15, bỏ chẩn đoán; giữ Auto Fill và nhật ký.
-Author: Mr Hạc 
+Description: CarPlayPro 1.3.7 - Checkbox nguồn tốc độ, Waze iOS15, bỏ chẩn đoán; giữ Auto Fill và nhật ký. Lề 0.2.7: bechou.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến); bechou (Lề)
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
 Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
@@ -417,9 +418,9 @@ Package: com.mrhac.karplayplo
 Name: CarPlayPro
 Version: 1.3.8
 Architecture: iphoneos-arm64
-Description: CarPlayPro 1.3.8 - Công tắc nguồn, mặc định 70/30, GPS iPhone, tên bài hát, ghim vị trí đỗ xe; giữ Auto Fill và nhật ký.
+Description: CarPlayPro 1.3.8 - Công tắc nguồn, mặc định 70/30, GPS iPhone, tên bài hát, ghim vị trí đỗ xe; giữ Auto Fill và nhật ký. Lề 0.2.7: bechou.
 Maintainer: Mr Hạc
-Author: Mr Hạc
+Author: Mr Hạc (tùy biến); bechou (Lề)
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
 Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
@@ -437,9 +438,9 @@ Package: com.mrhac.karplayplo
 Name: CarPlayPro
 Version: 1.3.9
 Architecture: iphoneos-arm64
-Description: CarPlayPro 1.3.9 - AI Maps GPS tùy chọn (thử nghiệm), tốc độ GPS trung bình/tối đa, giữ Auto Fill và nhật ký.
+Description: CarPlayPro 1.3.9 - AI Maps GPS tùy chọn (thử nghiệm), tốc độ GPS trung bình/tối đa, giữ Auto Fill và nhật ký. Lề 0.2.7: bechou.
 Maintainer: Mr Hạc
-Author: Mr Hạc
+Author: Mr Hạc (tùy biến); bechou (Lề)
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
 Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
@@ -457,9 +458,9 @@ Package: com.mrhac.karplayplo
 Name: CarPlayPro
 Version: 1.4.0
 Architecture: iphoneos-arm64
-Description: CarPlayPro 1.4.0 - AI Maps trên bong bóng (GPS thử nghiệm), chữ Editor by Hạc chạy ngang; giữ các nguồn HUD và nhật ký.
+Description: CarPlayPro 1.4.0 - AI Maps trên bong bóng (GPS thử nghiệm), chữ Editor by Hạc chạy ngang; giữ các nguồn HUD và nhật ký. Lề 0.2.7: bechou.
 Maintainer: Mr Hạc
-Author: Mr Hạc
+Author: Mr Hạc (tùy biến); bechou (Lề)
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
 Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
@@ -472,4 +473,44 @@ Size: 1271516
 MD5sum: 1623f843d4979083b2c717fabb2ae79f
 SHA1: c95af64d422cb4d61c96723744c1fb67d21ead4c
 SHA256: d37d74699c69d3c881470ee4332ddfb914e933cd8def4b3e0f4f0cdb752c73f5
+
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.4.1
+Architecture: iphoneos-arm64
+Description: CarPlayPro 1.4.1 - Independent AI Maps HUD, tốc độ từ GPS iPhone không mở AI Maps; API biển báo/camera chưa cấp. Lề 0.2.7: bechou.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến); bechou (Lề)
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
+Tag: compatible_min::ios15.0, compatible_max::ios15.7
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 7499
+Filename: CarPlayPro_1.4.1_Independent_AIMaps_HUD_iOS15.7_Rootless.deb
+Size: 1270100
+MD5sum: 4055ca9e83c805b26f4d06e1b040445d
+SHA1: 232f1b7ec44a48ab1357e0ab644c843fe9d423a7
+SHA256: bccc287a6c353e7db7365622bfed47c91253778465b548cbd167495a8a029c96
+
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.4.1-1
+Architecture: iphoneos-arm64
+Description: Mr Hạc
+Maintainer: Mr Hạc
+Author: Mr Hạc
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
+Tag: compatible_min::ios15.0, compatible_max::ios15.7
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 7499
+Filename: CarPlayPro_1.4.1-1_Independent_AIMaps_HUD_iOS15.7_Rootless.deb
+Size: 1269972
+MD5sum: c995b1e00833b217b055d71788b8a770
+SHA1: c890ee4f200eceba7489b96c97eb0dd328eca634
+SHA256: 698a64130b58df29e9eb8d80b81076f7e267d907a399640aa5ad37945e59224c
 
