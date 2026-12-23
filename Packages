@@ -208,3 +208,24 @@ MD5sum: a505636d5fcf4a9bc412caf8b7377c7c
 SHA1: 782fb828243952a80d0ac47f8f328e56176d38a7
 SHA256: 1e2d719af312923fa2a4e70a5fc8fc09b322b0c5da980886f5e0015bb2aca1a6
 
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.2.8
+Architecture: iphoneos-arm64
+Description: CarPlayPro 1.2.8 - SidePlay2 HUD Companion. Bỏ WynHUD; mở SidePlay2 đã cài để cấu hình bong bóng tốc độ. Không nhúng SidePlay2. Giữ GPS chuyến đi, chia màn hình, cấu hình và lịch sử. Tùy biến: Mr Hạc.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến giao diện)
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Replaces: com.hobang.carplay, com.mrhac.xetanghac
+Provides: com.hobang.carplay, com.mrhac.xetanghac
+Tag: compatible_min::ios15.0, compatible_max::ios18.9
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 1538
+Filename: CarPlayPro_1.2.8_SidePlay2_HUD_Companion_iOS15.7_Rootless.deb
+Size: 398176
+MD5sum: 4baa2fbc005ef6b25895e9975886e600
+SHA1: f35e7760fbb0e590858df8114bef1a40f69077ae
+SHA256: 95a6a007b758b47e4311a84f7401b54c9449321daa1cd2acc114e0bc0f674f81
+

@@ -1,6 +1,6 @@
 # CarPlayPro & KarPlay Plo — Kho Sileo công khai
 
-Mười phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
+Mười một phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
 
 | Phiên bản | Debian |
 | --- | --- |
@@ -14,6 +14,7 @@ Mười phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc
 | Smart Thermal & Code Optimization 1.2.5 | 1.2.5 |
 | Compact Menu 1.2.6 | 1.2.6 |
 | CarPlayPro — GPS Recovery & Branding | 1.2.7 |
+| CarPlayPro — SidePlay2 HUD Companion | 1.2.8 |
 
 ## Xuất bản trên GitHub Pages
 
@@ -21,7 +22,7 @@ Mười phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc
 Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển thị vào Sources trong Sileo.
 
-Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và mười DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
+Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và mười một DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
 Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
 
@@ -38,3 +39,5 @@ Bản 1.2.6: bỏ mô tả tại menu ứng dụng iPhone, preview, footer cài 
 Bản 1.2.7: tên hiển thị CarPlayPro, đổi thư viện/bundle/app và giữ ID gói tương thích, giữ nguyên chín DEB cũ tên KarPlay Plo. Nhận mẫu GPS trực tiếp, GPS iPhone tùy chọn khi người dùng cấp quyền, và chẩn đoán. Mở CarPlayPro khi đã kết nối, bật GPS chuyến đi, cho phép Khi dùng ứng dụng và Vị trí chính xác; không đóng cưỡng bức app. Các chuyến cũ thiếu mẫu không thể khôi phục số km. Chưa thử trên iPhone thật.
 
 Kho URL cũ: https://laohacpt.github.io/karplay-plo/ (không đổi URL hoặc mã gói). Tệp ZIP này là bản sẵn sàng để tải lên GitHub, không đồng nghĩa đã xuất bản.
+
+Bản 1.2.8: bỏ toàn bộ WynHUD trong payload, mở SidePlay2 cài độc lập để cấu hình bong bóng tốc độ từ VietMap Live/GOFA/Waze. Không tích hợp binary SidePlay2; hai tweak chưa kiểm chứng đồng thời. Xem README_BUILD.md trong source để kiểm tra khi xe đỗ. Các DEB cũ không thay đổi.
