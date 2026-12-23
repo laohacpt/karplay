@@ -1,6 +1,6 @@
 # CarPlayPro — Kho Sileo
 
-Mười chín phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
+Hai mươi phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
 
 | Phiên bản | Debian |
 | --- | --- |
@@ -23,6 +23,7 @@ Mười chín phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến
 | CarPlayPro — Unified Branding | 1.3.4 |
 | CarPlayPro — Auto Fill | 1.3.5 |
 | CarPlayPro — Clean Bubble UI | 1.3.6 |
+| CarPlayPro — Source Checkbox | 1.3.7 |
 
 ## Xuất bản trên GitHub Pages
 
@@ -30,7 +31,7 @@ Mười chín phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến
 Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển thị vào Sources trong Sileo.
 
-Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và mười chín DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
+Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và hai mươi DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
 Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
 
@@ -66,3 +67,6 @@ Bỏ lề ngoài vùng làm việc, đồng bộ lại scene theo ô thực tế
 
 ## Bản 1.3.6 — Clean Bubble UI
 Bỏ dòng phiên bản nhà cung cấp và khối logo/khẩu hiệu phía trên trang Cấu hình bong bóng. Giữ các cảnh báo, nút Maps, dữ liệu cấu hình, Auto Fill và các binary runtime 1.3.5. Bản thử nghiệm ARM64 rootless iOS 15.7, chưa chạy trực tiếp trên iPhone. Chỉ công bố những thành phần có quyền phân phối, giữ ghi công.
+
+## Bản 1.3.7 — Source Checkbox
+Bỏ mục Chẩn đoán và footer phiên bản, bỏ nút Maps thử nghiệm và observer thử nghiệm CarPlayPro. Giữ các nguồn gốc, đổi biểu tượng chọn nguồn sang checkbox. Trên iOS 15, xác minh Waze đã cài bằng LaunchServices trước khi bỏ trạng thái cảnh báo iOS 16; không sửa bộ đọc dữ liệu Waze, tương thích alert/GPS cần kiểm tra thực tế. Giữ Auto Fill và nhật ký. Bản thử nghiệm ARM64 rootless iOS 15.7 chưa chạy trên iPhone. Chỉ công khai thành phần có quyền phân phối, giữ ghi công.
