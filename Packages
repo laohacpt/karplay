@@ -187,3 +187,24 @@ MD5sum: 01ee8bae59e83a809d3f5ac5237467e7
 SHA1: b49ff57d2ae352570be930e629e69d32b7aefa29
 SHA256: dd0d5fbfdb8b5c89f58c7ac75e0609d7c3de59bdb85f700887dde53e66adfddb
 
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.2.7
+Architecture: iphoneos-arm64
+Description: CarPlayPro 1.2.7 - GPS Recovery & Branding. GPS callback trực tiếp, nguồn GPS iPhone có cấp quyền, chẩn đoán mẫu GPS, Compact Menu và Smart Thermal. Giữ lịch sử/cấu hình. Tùy biến: Mr Hạc; mô-đun HUD: WynHUD.
+Maintainer: Mr Hạc
+Author: Mr Hạc (tùy biến giao diện)
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay
+Provides: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay (= 0.4.0)
+Tag: compatible_min::ios15.0, compatible_max::ios18.9
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 2354
+Filename: CarPlayPro_1.2.7_GPS_Recovery_Branding_iOS15.7_Rootless.deb
+Size: 453372
+MD5sum: a505636d5fcf4a9bc412caf8b7377c7c
+SHA1: 782fb828243952a80d0ac47f8f328e56176d38a7
+SHA256: 1e2d719af312923fa2a4e70a5fc8fc09b322b0c5da980886f5e0015bb2aca1a6
+
