@@ -374,3 +374,23 @@ MD5sum: 2f4ea083d8725d9d9d24c851e3bf482d
 SHA1: 52ba95f1937fedb605206b81209c31896161b9ae
 SHA256: 1455bbf1274a132e7d06096efa6c55aced338bdd016eb00c12d9330ee4666960
 
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.3.6
+Architecture: iphoneos-arm64
+Description: CarPlayPro 1.3.6 - Gọn giao diện cấu hình bong bóng, giữ nguyên Auto Fill và nhật ký.
+Maintainer: Mr Hạc
+Author: Mr Hạc 
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
+Tag: compatible_min::ios15.0, compatible_max::ios15.7
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 7398
+Filename: CarPlayPro_1.3.6_Clean_Bubble_UI_iOS15.7_Rootless.deb
+Size: 1263848
+MD5sum: b09a85cf692436a96707c13b26c33efb
+SHA1: 04a298067b3cb329726dd7254e944f83a1b22ebe
+SHA256: 6d562e4f780d175574d23378c69edabfd96e226480a189fd4271233b9a1fb67c
+

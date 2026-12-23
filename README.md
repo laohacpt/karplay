@@ -1,6 +1,6 @@
 # CarPlayPro — Kho Sileo
 
-Mười tám phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
+Mười chín phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
 
 | Phiên bản | Debian |
 | --- | --- |
@@ -22,6 +22,7 @@ Mười tám phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến 
 | CarPlayPro — Lề HUD TEST | 1.3.3 |
 | CarPlayPro — Unified Branding | 1.3.4 |
 | CarPlayPro — Auto Fill | 1.3.5 |
+| CarPlayPro — Clean Bubble UI | 1.3.6 |
 
 ## Xuất bản trên GitHub Pages
 
@@ -29,7 +30,7 @@ Mười tám phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến 
 Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển thị vào Sources trong Sileo.
 
-Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và mười tám DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
+Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và mười chín DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
 Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
 
@@ -62,3 +63,6 @@ Tên kho, tên gói hiển thị: CarPlayPro. Giữ package ID cũ để cập n
 
 ## Bản 1.3.5 — Auto Fill
 Bỏ lề ngoài vùng làm việc, đồng bộ lại scene theo ô thực tế khi đổi 1–2 ô, giữ lại Dock, tiêu đề từng ô, tỷ lệ chia, tùy chọn tỷ lệ chữ và Lề 0.2.7. Bản thử nghiệm ARM64 rootless iOS 15.7; chưa kiểm thử trực tiếp trên xe. Kho ZIP riêng: chỉ xuất bản các thành phần có quyền phân phối; giữ ghi công.
+
+## Bản 1.3.6 — Clean Bubble UI
+Bỏ dòng phiên bản nhà cung cấp và khối logo/khẩu hiệu phía trên trang Cấu hình bong bóng. Giữ các cảnh báo, nút Maps, dữ liệu cấu hình, Auto Fill và các binary runtime 1.3.5. Bản thử nghiệm ARM64 rootless iOS 15.7, chưa chạy trực tiếp trên iPhone. Chỉ công bố những thành phần có quyền phân phối, giữ ghi công.
