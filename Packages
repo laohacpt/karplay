@@ -514,3 +514,23 @@ MD5sum: c995b1e00833b217b055d71788b8a770
 SHA1: c890ee4f200eceba7489b96c97eb0dd328eca634
 SHA256: 698a64130b58df29e9eb8d80b81076f7e267d907a399640aa5ad37945e59224c
 
+Package: com.mrhac.karplayplo
+Name: CarPlayPro
+Version: 1.4.2
+Architecture: iphoneos-arm64
+Description: Mr Hạc
+Maintainer: Mr Hạc
+Author: Mr Hạc
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, uikittools
+Conflicts: com.hobang.carplay, com.mrhac.xetanghac, com.wynhud.carplay, com.carplaypro.speed, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
+Replaces: com.hobang.carplay, com.mrhac.xetanghac, dev.bechou.le, org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
+Tag: compatible_min::ios15.0, compatible_max::ios15.7
+Icon: file:///var/jb/Library/PreferenceLoader/Preferences/CarPlayProPackageIcon.png
+Installed-Size: 7534
+Filename: CarPlayPro_1.4.2_Independent_OSM_HUD_iOS15.7_Rootless.deb
+Size: 1279580
+MD5sum: 62443c7ea3b80896bcb913c35cb3dc76
+SHA1: 846e157d1f214a17bc2c8cbce81720a7b37d5965
+SHA256: 280b979a35ef284902aaab1a5bec29adffe3631e47aac59595dd8d84eb34e000
+
