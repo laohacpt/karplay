@@ -1,6 +1,6 @@
 # CarPlayPro — Kho Sileo
 
-Hai mươi sáu phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
+30 phiên bản dùng chung package ID `com.mrhac.karplayplo`, kiến trúc `iphoneos-arm64`, dành cho iOS 15.7 rootless (Dopamine).
 
 | Phiên bản | Debian |
 | --- | --- |
@@ -30,14 +30,26 @@ Hai mươi sáu phiên bản dùng chung package ID `com.mrhac.karplayplo`, ki�
 | CarPlayPro — Independent AI Maps HUD | 1.4.1 |
 | CarPlayPro — Sileo Metadata | 1.4.1-1 |
 | CarPlayPro — Independent OSM HUD | 1.4.2 |
+| CarPlayPro — Stable Trip Recovery | 1.4.3 |
+| CarPlayPro — HUD Recovery & Per-Trip Delete | 1.4.4 |
+| CarPlayPro — Adaptive HUD & Smart Recovery (BETA) | 1.5.0 |
+| CarPlayPro — Adaptive HUD & Trip History (BETA) | 1.5.1 |
+
+## Bản cập nhật mới nhất 1.5.1 (BETA)
+
+- Checkbox chọn nhiều chuyến, chọn tất cả / bỏ chọn tất cả, xác nhận xóa không cần PIN.
+- Lưu lịch sử 1/3/6/12 tháng hoặc vĩnh viễn (mặc định); không giới hạn cứng 50 chuyến.
+- Giữ HUD GPS iPhone/Waze từ 1.5.0, không có mô-đun Lề trong hai gói mới nhất. Chuyến đang ghi nhận không bị xóa.
+- Giữ nguyên 28 DEB cũ và bổ sung 1.5.0, 1.5.1. Không tự động xóa nhật ký khi nâng cấp.
+- Đây là bản BETA, đã build/kiểm tra tĩnh, chưa kiểm thử trên iPhone và xe thật.
 
 ## Xuất bản trên GitHub Pages
 
-Đặt tất cả các tập tin, bao gồm `.nojekyll`, trực tiếp tại thư mục gốc nhánh `main`.
+Đặt tất cả các tập tin NẰM TRONG thư mục `karplay-plo`, bao gồm `.nojekyll`, trực tiếp tại thư mục gốc nhánh `main` của repo `laohacpt/karplay-plo`. Không tạo thêm thư mục `karplay-plo` lồng bên trong. Commit các thay đổi cùng lúc, đợi GitHub Pages triển khai thành công. Trong Sileo mở Sources và làm mới kho; nếu đã cài cùng Package ID bản thấp hơn, Sileo sẽ nhận 1.5.1 là bản nâng cấp.
 Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Sau khi GitHub báo site đã hoạt động, thêm URL HTTPS được hiển thị vào Sources trong Sileo.
 
-Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và hai mươi sáu DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
+Kho có cấu trúc APT phẳng, gồm Packages (không nén, gzip, bzip2, xz), Release và 30 DEB. Release hiện chưa ký GPG. Không tắt các kiểm tra bảo mật của hệ thống để cài đặt. Các bản tùy biến đã kiểm tra tĩnh, chưa xác minh chạy thực tế trên tất cả màn hình CarPlay. Sao lưu trước khi cập nhật, cài và cấu hình khi xe đang đỗ.
 
 Ghi công: tùy biến giao diện Mr Hạc; HoBang Developer (HoBang); WynHUD và các tác giả upstream theo thông báo được giữ trong các DEB.
 
@@ -94,3 +106,9 @@ Mô tả, tác giả và người duy trì trong Sileo: Mr Hạc. Chỉ chỉnh 
 
 ## Bản 1.4.2 — Independent OSM HUD (thử nghiệm)
 GPS iPhone + giới hạn tốc độ được ghi rõ trong OpenStreetMap khi khớp đoạn đường và hướng. Không có camera/biển báo chưa xác thực; không dùng API riêng. Nguồn OSM tắt mặc định, chọn máy chủ Overpass HTTPS và đồng ý gửi tọa độ làm tròn; máy chủ công cộng chỉ dành thử nghiệm cá nhân, triển khai rộng cần máy chủ phù hợp. © OpenStreetMap contributors, ODbL: https://www.openstreetmap.org/copyright. Chưa thử trên xe thật.
+
+## Bản 1.4.3 — Stable Trip Recovery (thử nghiệm)
+Giảm hook khi kết nối; HUD GPS/OSM độc lập và tự lấp đầy bổ sung tắt mặc định; giữ bố cục lõi và các nguồn cũ. Phân biệt ngắt kết nối đã xác nhận, kết thúc ước tính và chưa xác nhận; công tắc ghi nhật ký, xóa lịch sử qua mật khẩu. Giữ dữ liệu cũ. Chưa xác nhận nguyên nhân crash hay kiểm thử iPhone/xe thật.
+
+## Bản 1.4.4 — HUD Recovery & Per-Trip Delete (thử nghiệm)
+Bấm giữ từng chuyến để mở menu xóa có PIN, giữ các chuyến khác. Đồng bộ tệp bố cục HUD khi app Home khác; phát thông báo layout. HUD tốc độ GPS dự phòng tùy chọn chỉ gắn vào cửa sổ CarPlayApp có sẵn, không hook renderer gốc, không sửa guard. Chưa kiểm tra trên xe thật.
